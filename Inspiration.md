@@ -4,3 +4,4 @@
 * [FlowingData](http://flowingdata.com)
 * [Visualising Data](http://www.visualisingdata.com)
 * [University of Wshington Data Lab](http://idl.cs.washington.edu)
+* [Information is beautiful](http://www.informationisbeautiful.net)
